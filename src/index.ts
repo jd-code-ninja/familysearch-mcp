@@ -530,7 +530,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
         return { content: [{ type: "text", text: JSON.stringify(data, null, 2) }] };
       }
       case "get-person-change-history": {
-        const data = await apiGet(`/tree/persons/${a.personId}/change-history`, cookies);
+        const data = await apiGet(`/tree/persons/${a.personId}/changes`, cookies);
         return { content: [{ type: "text", text: JSON.stringify(data, null, 2) }] };
       }
       case "get-person-notes": {
